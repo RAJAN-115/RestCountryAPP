@@ -2,6 +2,16 @@
 
 A comprehensive React application that displays detailed information about countries worldwide using static country data. This app features search functionality, region filtering, detailed country views, and a responsive design with dark/light mode support.
 
+## Project at a glance
+
+**[Live application](https://nationpalette.netlify.app/) · [Developer profile](https://github.com/RAJAN-115) · [AI agent instructions](AGENTS.md)**
+
+- **Problem:** Make country information easy to explore through search, region filters and detail pages.
+- **Implementation:** React 18, React Router 6, Parcel and CSS; local JSON data in REST Countries format rather than a live API dependency.
+- **Review priorities:** keyboard accessibility, responsive layouts, filter and navigation regression tests, and clear dataset attribution.
+- **Verification:** `npm ci`, `npm run build`, then `npm start` for manual checks. No automated test script is declared in package.json. Build and runtime checks have not been executed in this update.
+- **Maintenance:** [Dependabot](.github/dependabot.yml) is configured to propose weekly dependency updates for review.
+
 ## 🌟 Live Demo
 
 **[View Live Application](https://nationpalette.netlify.app/)**
